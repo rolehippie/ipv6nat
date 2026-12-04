@@ -1,5 +1,12 @@
 ---
+# @var ipv6nat_version:description: Version of the release to install
+# renovate: datasource=github-releases depName=robbertkl/docker-ipv6nat
+ipv6nat_version: 0.29.1
+
+# @var ipv6nat_arch:description: Target system architecture of the binary
+ipv6nat_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'armv6', 'armv7l': 'armv7'}.get(ansible_facts['architecture'], 'amd64') }}"
+
 # @var ipv6nat_download:description: Download URL for ipv6nat binary
-ipv6nat_download: https://github.com/robbertkl/docker-ipv6nat/releases/download/v0.4.0/docker-ipv6nat.amd64
+ipv6nat_download: https://github.com/robbertkl/docker-ipv6nat/releases/download/v{{ ipv6nat_version }}/docker-ipv6nat.{{ ipv6nat_arch }}
 
 ...
