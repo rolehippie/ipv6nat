@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.4.1](https://github.com/rolehippie/ipv6nat/compare/v2.4.0...v2.4.1) (2026-12-15)
+
+### Bugfixes
+
+* we need docker before launching the container ([7db87e9](https://github.com/rolehippie/ipv6nat/commit/7db87e9e8516f93e23bd8e18f7193d22bc4340c0))
+
 ## [2.4.0](https://github.com/rolehippie/ipv6nat/compare/v2.3.0...v2.4.0) (2026-12-07)
 
 * automated release update [skip ci] ([54580a7](https://github.com/rolehippie/ipv6nat/commit/54580a7891b5ec0e7bc2bab9136b9c2a714c9541))
